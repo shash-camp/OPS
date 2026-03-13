@@ -1,0 +1,35 @@
+{
+  "name": "automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "build:watch": "tsc --noEmit --watch",
+    "type-check": "tsc --noEmit",
+    "test": "dotenv -e .env.test -- npx playwright test",
+    "test:test": "dotenv -e .env.test -- npx playwright test",
+    "test:staging": "dotenv -e .env.staging -- npx playwright test",
+    "test:prod": "dotenv -e .env.prod -- npx playwright test",
+    "test:headed": "dotenv -e .env.test -- npx playwright test --headed",
+    "test:debug": "dotenv -e .env.test -- npx playwright test --debug",
+    "test:ui": "dotenv -e .env.test -- npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "@types/oracledb": "^6.10.1",
+    "dotenv": "^17.3.1",
+    "dotenv-cli": "^11.0.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "oracledb": "^6.10.0"
+  }
+}
